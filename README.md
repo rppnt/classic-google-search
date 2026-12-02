@@ -59,3 +59,7 @@ A `MutationObserver` started at `document_start` fixes each part of the page in 
 ## Permissions
 
 The extension needs **no special permissions**. It only injects a content script and a stylesheet into Google Search pages. It doesn't collect, store or send any data.
+
+## License
+
+[MIT](LICENSE) © 2026 rppnt
