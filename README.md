@@ -28,9 +28,9 @@ To update, pull or download the latest version and click the **↻ reload** butt
 
 ## Supported sites
 
-Google Search on `google.com`, `google.es` and most major European and Latin American Google domains (see `matches` in `manifest.json`). To add another domain, append it to that list and reload the extension.
+Google Search on **all 187 Google Search domains** (`www.google.com`, `www.google.es`, `www.google.co.uk`, `www.google.com.mx`…), taken from Google's official list at [google.com/supported_domains](https://www.google.com/supported_domains).
 
-It only runs on the homepage (`/`), search results (`/search`) and `/webhp`.
+It only runs on the homepage (`/`), search results (`/search`) and `/webhp`. It needs no extra permissions.
 
 ## How it works
 
