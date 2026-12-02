@@ -1,0 +1,39 @@
+/* Applied before the page loads, so the sidebar never flashes. */
+[jsname="NlVIob"],
+.qEn1od,
+.UIizDd,
+[role="navigation"][aria-label*="Modo IA"],
+[role="navigation"][aria-label*="AI Mode"],
+[data-gsb-hidden] {
+  display: none !important;
+}
+
+/* Hides the page for a few milliseconds while the extension fixes the header */
+html.gsb-pending body {
+  visibility: hidden !important;
+}
+
+/* Logo that Google puts inside the search box in some layouts */
+form a.FgNLaf {
+  display: none !important;
+}
+
+/* Top-left corner logo (the "G" or "Google"): any link to the Google homepage
+   outside the search form. Hidden from the very first moment, without waiting. */
+html:has(form#tsf) a[href*="/webhp"]:not(form a):not(#gsb-logo),
+html:has(form#tsf) a[href="/"]:not(form a):not(#gsb-logo),
+html:has(form#tsf) a[href^="/?"]:not(form a):not(#gsb-logo),
+html:has(form#tsf) header a[aria-label*="página principal de Google"],
+html:has(form#tsf) header a[aria-label*="Google homepage"] {
+  display: none !important;
+}
+
+/* Logo added by the extension when Google does not show its own */
+#gsb-logo {
+  display: block !important;
+}
+#gsb-logo img {
+  width: 92px;
+  height: 30px;
+  display: block;
+}
